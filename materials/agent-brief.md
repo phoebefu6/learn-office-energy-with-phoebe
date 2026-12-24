@@ -61,7 +61,7 @@ paragraph, or drop a component to fit.
   numbers will differ", never invented outputs as if run.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. Any non-English term carries its English in brackets right after it,
   every occurrence. Better: just use the English word.
 - Titles, widget ids and class names must not collide with siblings: do not use "A system you
